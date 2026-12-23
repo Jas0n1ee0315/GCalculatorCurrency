@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GCalculator Currency</string>
+    <string name="module_description">Force-enable Unit &amp; Currency Conversion (Rosetta) in Google Calculator 10.0+</string>
+</resources>
